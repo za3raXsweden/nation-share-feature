@@ -1,0 +1,11 @@
+{
+  "name": "nation-share-demo",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3"
+  }
+}

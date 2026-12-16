@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 562 360">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#86becb"/><stop offset="1" stop-color="#ffe2b7"/>
+    </linearGradient>
+    <g id="seat">
+      <rect width="68" height="90" rx="14" fill="#183347"/>
+      <path d="M7 64V16Q7 7 16 7H52Q61 7 61 16V64" fill="#28536a"/>
+    </g>
+    <g id="desk">
+      <path fill="#fff3db" d="M0 0h44l8 13H3z"/>
+      <path stroke="#284151" stroke-width="3" fill="none" d="M55 8l-7-28-12-5"/>
+      <ellipse cx="55" cy="8" rx="10" ry="3" fill="#273649"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h562v205H0z"/>
+  <circle cx="394" cy="83" r="44" fill="#fff0bc"/>
+  <path fill="#70969b" d="M0 70l96 45 63-20 142 49 146-41 115 20v65H0z"/>
+  <path fill="#427485" d="M0 124l160 13 145 22 161-28 96-36v95H0z"/>
+  <path fill="#76aeb6" d="M0 164h562v100H0z"/>
+  <path stroke="#ffe6bc" stroke-width="3" d="M351 172h82m-66 7h70m-99 9h70m-25 7h65"/>
+  <path fill="#f3edda" d="M0 186l129-48v19l58-12 75 41z"/>
+  <path fill="#345865" d="M65 177l58-27v27zm72-12 45-11 38 23h-83z"/>
+  <path stroke="#162d42" stroke-width="9" d="M35 0v244M155 0v244M275 0v244M475 0v244M0 218h562"/>
+  <path fill="#365464" d="M0 222h562v138H0z"/>
+  <use href="#seat" x="65" y="188"/><use href="#seat" x="185" y="188"/>
+  <use href="#seat" x="305" y="188"/><use href="#seat" x="425" y="188"/>
+  <ellipse cx="281" cy="317" rx="340" ry="81" fill="#ad6944"/>
+  <ellipse cx="281" cy="305" rx="340" ry="76" fill="#dd9c65"/>
+  <use href="#desk" x="77" y="260"/><use href="#desk" x="193" y="245"/>
+  <use href="#desk" x="309" y="245"/><use href="#desk" x="425" y="260"/>
+  <ellipse cx="281" cy="301" rx="152" ry="20" fill="#854d39"/>
+  <use href="#seat" transform="translate(40 302) scale(1.7)"/>
+  <use href="#seat" transform="translate(223 320) scale(1.7)"/>
+  <use href="#seat" transform="translate(406 302) scale(1.7)"/>
+</svg>

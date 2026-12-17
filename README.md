@@ -4,6 +4,8 @@
 
 [Try the prototype](https://za3raxsweden.github.io/nation-share-feature/)
 
+[Read the interactive APL report](https://za3raxsweden.github.io/nation-share-feature/report.html)
+
 Standalone dark-themed sharing prototype. The post, original SVG illustration and surrounding navigation are static examples. There is no Nation account, API or backend integration.
 
 ## Try it locally
